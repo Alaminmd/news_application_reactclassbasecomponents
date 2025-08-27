@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/news_application_reactclassbasecomponents/static/css/main.f855e6bc.css",
+    "main.js": "/news_application_reactclassbasecomponents/static/js/main.6d782f36.js",
+    "static/js/453.f0af0c5b.chunk.js": "/news_application_reactclassbasecomponents/static/js/453.f0af0c5b.chunk.js",
+    "index.html": "/news_application_reactclassbasecomponents/index.html",
+    "main.f855e6bc.css.map": "/news_application_reactclassbasecomponents/static/css/main.f855e6bc.css.map",
+    "main.6d782f36.js.map": "/news_application_reactclassbasecomponents/static/js/main.6d782f36.js.map",
+    "453.f0af0c5b.chunk.js.map": "/news_application_reactclassbasecomponents/static/js/453.f0af0c5b.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.f855e6bc.css",
+    "static/js/main.6d782f36.js"
+  ]
+}
